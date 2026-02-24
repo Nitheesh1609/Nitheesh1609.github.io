@@ -1,0 +1,22 @@
+---
+layout: default
+title: Blog
+---
+
+<div class="section-title">
+  <h2>Blog</h2>
+  <p>Notes on embedded systems, storage, Linux kernel, and related topics.</p>
+</div>
+
+{% for post in site.posts %}
+<article class="mb-5 pb-4" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+  <h3 style="margin-bottom: 0.5rem;"><a href="{{ post.url }}" style="color: #12d640;">{{ post.title }}</a></h3>
+  <p class="text-muted small">{{ post.date | date: "%B %d, %Y" }}</p>
+  <p>{{ post.excerpt | strip_html | truncate: 200 }}</p>
+  <a href="{{ post.url }}">Read more &rarr;</a>
+</article>
+{% endfor %}
+
+{% if site.posts.size == 0 %}
+<p class="text-muted">No posts yet. Check back soon!</p>
+{% endif %}
