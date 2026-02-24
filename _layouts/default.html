@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5BB8W2X');</script>
+  <link rel="icon" type="image/png" href="/favicon.png"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}Nitheesh Prakash</title>
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | truncate: 160 }}{% else %}Nitheesh Prakash - Engineer at Samsung Semiconductors. Embedded systems, Linux kernel, NVMe, SPDK.{% endif %}">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="/assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G91JEPNRD3"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-G91JEPNRD3');</script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BB8W2X" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <header id="header" class="header-tops" style="background: url(/assets/img/background/bg7.jpg);">
+    <div class="container">
+      <h1><a href="/">Nitheesh Prakash</a></h1>
+      <h2 style="color:#fff">Blog</h2>
+      <nav class="nav-menu d-none d-lg-block">
+        <ul>
+          <li><a href="/"><span>Home</span></a></li>
+          <li><a href="/#about"><span>About</span></a></li>
+          <li><a href="/#education"><span>Education</span></a></li>
+          <li><a href="/#experience"><span>Experience</span></a></li>
+          <li><a href="/#portfolio"><span>Projects</span></a></li>
+          <li class="active"><a href="/blog/"><span>Blog</span></a></li>
+          <li><a href="https://drive.google.com/file/d/1Q0t1cizsN5SR7vukq3alyR4MCBchVmF0/view?usp=sharing" target="_blank"><span>Resume</span></a></li>
+          <li><a href="/#contacts"><span>Contact</span></a></li>
+        </ul>
+      </nav>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/nitheesh-prakash-20894618b/" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com/Nitheesh1609" target="_blank" class="github"><i class="bx bxl-github"></i></a>
+        <a href="mailto:nith16eesh@gmail.com" target="_blank" class="google"><i class="bx bxl-google"></i></a>
+      </div>
+    </div>
+  </header>
+  <main style="min-height: 60vh; padding: 60px 0;">
+    <div class="container">
+      {{ content }}
+    </div>
+  </main>
+  <script src="/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

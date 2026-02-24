@@ -1,1 +1,17 @@
-theme: jekyll-theme-cayman
+# Jekyll config - minimal blog alongside static HTML portfolio
+title: Nitheesh Prakash
+description: Engineer at Samsung Semiconductors. Embedded systems, Linux kernel, NVMe, SPDK.
+baseurl: ""
+url: ""
+
+# Exclude from processing (keep as static)
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Readme.md
+  - LICENSE
+
+# Markdown
+markdown: kramdown
+kramdown:
+  input: GFM
